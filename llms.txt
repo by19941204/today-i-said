@@ -20,7 +20,7 @@
 - “List everything I said I would do.”
 
 ## How it works
-- Read a short joke aloud once. The app learns your voice in under a minute.
+- Read one joke aloud once. The app learns your voice in under a minute.
 - Have each family member who agrees read it too, under their own name.
 - Talk as usual. It records only when someone speaks, and writes down who said what.
 - Each day becomes one text file. Copy it to an AI, or save it in a synced folder that your AI can read.
