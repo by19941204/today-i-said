@@ -1,6 +1,6 @@
 # Today I Said
 
-> Today I Said is a Mac app that does one thing: it keeps a record of what you and your family say at home, with times and names, in one text file a day. AI can write your diary, recall and analyze. What it lacks is the record. Speech is processed on your Mac.
+> Today I Said is a Mac app that turns what you and your family say at home into one text file a day, with times and names. It works offline, and any AI can read it.
 
 ## Why keep a record
 - No AI knows what you said today. Without a record, you have to tell it everything again.
@@ -47,6 +47,13 @@
 - Does it record my family? Only those who read the passage themselves. Their lines start with their name, and you can delete their voice at any time. Others are not written down by default, but tell everyone you live with that the app is on.
 - Is it always listening? Yes, while it is on. The menu bar icon and the orange microphone dot in macOS show it. You can pause for an hour, until morning, or until you resume.
 - What about passwords said aloud? The app tries to hide things that sound like passwords and codes. It cannot catch all of them, so avoid saying them aloud.
+- Which AI can read the record? Any that takes text, such as ChatGPT, Claude, Gemini or a model on your own Mac. The files are plain .txt, so you can switch at any time.
+- How is it different from a voice recorder or a meeting app? A voice recorder keeps sound that you start by hand and have to play back. Meeting apps are made for calls. This app stays on at home, keeps no sound, and gives you one text file a day with times and names.
+- Does it work offline? Yes. The speech models are inside the app, so it needs no internet. That is also why it is large.
+- Which languages does it understand? Chinese, Japanese and English, mixed as you like. Others may work but have been tested less.
+- How accurate is it? It makes mistakes, more often with casual speech, background noise or a distant microphone. Put the microphone close to where you talk.
+- Is it legal to record at home? It depends on where you live. In some places one person's consent is enough, in others everyone must agree, and recording a conversation that you take no part in is often an offence. Add only people who agree, tell visitors, and pause when someone asks. This is general information, not legal advice.
+- Where can I get it, and what does it cost? It is not out yet. It is planned for the Mac App Store, and the first version will be free.
 
 ## Pages
 - [English: Home](https://by19941204.github.io/today-i-said/en/)
