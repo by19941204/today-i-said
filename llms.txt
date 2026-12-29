@@ -1,0 +1,63 @@
+# Today I Said
+
+> Today I Said is a Mac app that does one thing: it keeps a record of what you and your family say at home, with times and names, in one text file a day. AI can write your diary, recall and analyze. What it lacks is the record. Speech is processed on your Mac.
+
+## Why keep a record
+- No AI knows what you said today. Without a record, you have to tell it everything again.
+- Writing it down yourself rarely lasts, and you leave things out. What you said at the time is closer to how the day really was.
+- It gets more useful as it grows. A month or a year from now, you can still go back.
+
+## It only records
+- As it was said. No summary, no rewriting, no scores. Each line is a time, who spoke, and what they said. Speech recognition does make mistakes, and things that sound like passwords are hidden.
+- One plain text file a day, in the folder you choose.
+- Any model can use it. There is no AI assistant in the app. Which one you use, and what you ask, is up to you. If you switch later, the record stays the same.
+
+## What you can then ask an AI
+- “Turn this into today's diary.”
+- “What was that book I mentioned last week?”
+- “Read this month. What was on my mind, and what do I keep putting off?”
+- “What did Mom ask me to do?”
+- “List everything I said I would do.”
+
+## How it works
+- Read a short joke aloud once. The app learns your voice in under a minute.
+- Have each family member who agrees read it too, under their own name.
+- Talk as usual. It records only when someone speaks, and writes down who said what.
+- Each day becomes one text file. Copy it to an AI, or save it in a synced folder that your AI can read.
+
+## Made for the Mac that is always on
+- A Mac mini at home is a good fit: it stays on, so it can listen all day. Plug in a microphone, set the app to open at login, and leave it.
+- It also works on any other Mac with Apple silicon.
+
+## Good to know
+- The TV, music and people who have not read the passage are left out by default. You can turn them on; they are then marked, not named.
+- It is not perfect. A line from the TV can slip in, two similar voices can be mixed up, and speech far from the microphone can be missed.
+- Speech becomes text on your Mac, and the recording is then deleted. No account and no server.
+- It handles Chinese, Japanese and English in the same day, without switching. Other languages may work but are less tested.
+
+## What you need
+- A Mac with Apple silicon and macOS 13 or later. 16 GB of memory is recommended.
+- A microphone. A Mac mini, Mac Studio or Mac Pro needs an external one.
+- About 5 GB of free space, because the speech models are included.
+
+## Questions
+- Is there an AI in the app that writes my diary? No. The app only keeps the record. For the diary, use any AI you like: copy the day's text to it, or let it read the folder. The text is then handled under that assistant's own privacy policy.
+- Does it upload my voice? No. Speech is turned into text on your Mac, and the app has no server. If you choose a folder that syncs, such as Google Drive or iCloud Drive, that service receives the text files, never the sound.
+- Are recordings kept? No. Each recording is deleted as soon as it becomes text. If it could not be turned into text, it is deleted within a day.
+- Does it record my family? Only those who read the passage themselves. Their lines start with their name, and you can delete their voice at any time. Others are not written down by default, but tell everyone you live with that the app is on.
+- Is it always listening? Yes, while it is on. The menu bar icon and the orange microphone dot in macOS show it. You can pause for an hour, until morning, or until you resume.
+- What about passwords said aloud? The app tries to hide things that sound like passwords and codes. It cannot catch all of them, so avoid saying them aloud.
+
+## Pages
+- [English: Home](https://by19941204.github.io/today-i-said/en/)
+- [English: Privacy](https://by19941204.github.io/today-i-said/en/privacy.html)
+- [English: Terms](https://by19941204.github.io/today-i-said/en/terms.html)
+- [English: Support](https://by19941204.github.io/today-i-said/en/support.html)
+- [日本語: ホーム](https://by19941204.github.io/today-i-said/ja/)
+- [日本語: プライバシー](https://by19941204.github.io/today-i-said/ja/privacy.html)
+- [日本語: 利用規約](https://by19941204.github.io/today-i-said/ja/terms.html)
+- [日本語: サポート](https://by19941204.github.io/today-i-said/ja/support.html)
+- [中文: 首页](https://by19941204.github.io/today-i-said/zh/)
+- [中文: 隐私](https://by19941204.github.io/today-i-said/zh/privacy.html)
+- [中文: 条款](https://by19941204.github.io/today-i-said/zh/terms.html)
+- [中文: 帮助](https://by19941204.github.io/today-i-said/zh/support.html)

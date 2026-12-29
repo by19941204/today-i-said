@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://by19941204.github.io/today-i-said/sitemap.xml
