@@ -36,7 +36,7 @@
 - It handles Chinese, Japanese and English in the same day, without switching. Other languages may work but are less tested.
 
 ## What you need
-- A Mac with Apple silicon and macOS 26 or later. 16 GB of memory is recommended.
+- A Mac with Apple silicon and macOS 26 or later. 16 GB of memory is recommended. 8 GB has not been tested and may be slow.
 - A microphone. A Mac mini, Mac Studio or Mac Pro needs an external one.
 - About 3 GB of free space, because the speech models are included.
 
