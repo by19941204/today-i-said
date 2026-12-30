@@ -1,6 +1,6 @@
 # Today I Said
 
-> Today I Said is a Mac app that turns what you and your family say at home into one text file a day, with times and names. It works offline, and any AI can read it.
+> Today I Said is a free Mac app that turns what you and your family say at home into one text file a day, with times and names. It works offline, and any AI can read it.
 
 ## Why keep a record
 - No AI knows what you said today. Without a record, you have to tell it everything again.
@@ -40,6 +40,24 @@
 - A microphone. A Mac mini, Mac Studio or Mac Pro needs an external one.
 - About 3 GB of free space, because the speech models are included.
 
+## Free to use
+- There are no ads, in-app purchases or subscriptions, and you do not need an account.
+- It was sent to Apple for review on December 30, 2026, and cannot be downloaded yet. It will come to the Mac App Store first in Japan, Singapore, Malaysia, the UK, Canada and Australia.
+
+## Guides
+- [How to turn what you say all day into a diary with AI](https://by19941204.github.io/today-i-said/en/diary.html): Keep a text record of what you say at home, then ask any AI for a diary based only on it. Steps, a sample day, and a prompt you can copy. Uses a free Mac app.
+- [5 ways to keep a record of what is said at home, compared](https://by19941204.github.io/today-i-said/en/compare.html): Voice memos, dictation, meeting apps, wearable recorders and an always-on Mac app: how each starts, what you get, and when each is the better choice.
+- [Use a Mac mini as an always-on voice log at home](https://by19941204.github.io/today-i-said/en/mac-mini.html): A Mac mini that stays on can write down what is said at home, offline and free. What you need, how to set it up, and how much of the Mac it used in our test.
+- [Offline speech recognition on a Mac: what we measured](https://by19941204.github.io/today-i-said/en/accuracy.html): Error rates of two open speech models on 229 public recordings in Chinese, Japanese, English and Spanish, with room echo and noise added. Method and limits included.
+- [一日に話したことを、AIで日記にする方法](https://by19941204.github.io/today-i-said/ja/diary.html): 家で話したことを文字で残し、その記録だけをもとにAIに日記を書いてもらう方法。手順、一日の例、そのまま使える指示文つき。無料のMacアプリを使います。
+- [家で話したことを記録する5つの方法を比べる](https://by19941204.github.io/today-i-said/ja/compare.html): ボイスメモ、音声入力、会議アプリ、身に着ける録音機、つけたままのMacアプリ。始め方、残るもの、どんな人に向くかを比べました。
+- [Mac miniを、家の会話をいつも書き留める記録係にする](https://by19941204.github.io/today-i-said/ja/mac-mini.html): つけたままのMac miniで、家で話したことをオフライン、無料で文字に残す方法。必要なもの、設定、実際に測ったMacの負荷を紹介します。
+- [Macのオフライン音声認識を実際に測った結果](https://by19941204.github.io/today-i-said/ja/accuracy.html): 公開されている録音229本（日本語、中国語、英語、スペイン語）に部屋の響きと雑音を加え、2つの音声認識モデルの誤り率を測りました。方法と限界も載せています。
+- [怎么把一天说的话，用 AI 写成日记](https://by19941204.github.io/today-i-said/zh/diary.html): 先把在家说的话留成文字，再让 AI 只根据这份记录写日记。有步骤、一天的样子，和可以直接复制的提示词。用的是免费的 Mac 应用。
+- [记录在家说的话，5 种办法对比](https://by19941204.github.io/today-i-said/zh/compare.html): 语音备忘录、听写、会议软件、随身录音设备、一直开着的 Mac 应用：怎么开始、留下什么、各自适合谁。
+- [用 Mac mini 做家里一直开着的语音记录](https://by19941204.github.io/today-i-said/zh/mac-mini.html): 让一直开着的 Mac mini 把家里说的话写成文字，不联网，免费。需要什么、怎么设置，以及我们实测它占用多少电脑资源。
+- [Mac 离线语音识别实测：中文、日语、英语错多少](https://by19941204.github.io/today-i-said/zh/accuracy.html): 用 229 段公开的真人录音，加上房间回声和杂音，测了两个开源语音模型在中文、日语、英语、西班牙语上的错误率。附方法和局限。
+
 ## Questions
 - Is there an AI in the app that writes my diary? No. The app only keeps the record. For the diary, use any AI you like: copy the day's text to it, or let it read the folder. The text is then handled under that assistant's own privacy policy.
 - Does it upload my voice? No. Speech is turned into text on your Mac, and the app has no server. If you choose a folder that syncs, such as Google Drive or iCloud Drive, that service receives the text files, never the sound.
@@ -53,7 +71,8 @@
 - Which languages does it understand? Chinese, Japanese and English, mixed as you like. Others may work but have been tested less.
 - How accurate is it? It makes mistakes, more often with casual speech, background noise or a distant microphone. Put the microphone close to where you talk.
 - Is it legal to record at home? It depends on where you live. In some places one person's consent is enough, in others everyone must agree, and recording a conversation that you take no part in is often an offence. Add only people who agree, tell visitors, and pause when someone asks. This is general information, not legal advice.
-- Where can I get it, and what does it cost? It is not out yet. It is planned for the Mac App Store, and the first version will be free.
+- Is it free? Yes, the app is free to use. There are no ads, in-app purchases or subscriptions, and you do not need an account.
+- Where can I get it? It was sent to Apple for review on December 30, 2026, and cannot be downloaded yet. It will come to the Mac App Store first in Japan, Singapore, Malaysia, the UK, Canada and Australia.
 
 ## Pages
 - [English: Home](https://by19941204.github.io/today-i-said/en/)
