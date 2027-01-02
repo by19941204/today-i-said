@@ -47,7 +47,7 @@ The app's real window, shortened, with a made-up day. No sound. The green marks 
 - Read a short, funny passage aloud, just once. The app learns your voice in under a minute.
 - Have each family member who agrees read it too, under their own name.
 - Talk as usual. It records only when someone speaks, and writes down who said what.
-- Each day becomes one text file. Copy it to an AI, or save it in a synced folder that your AI can read.
+- Each day becomes one text file. Copy the whole day with one button and paste it into an AI, or save it in a synced folder that your AI can read.
 
 ### Limits
 
@@ -60,6 +60,7 @@ The app's real window, shortened, with a made-up day. No sound. The green marks 
 
 - [Free Mac app that transcribes what is said at home, for your AI agents | Today I Said](https://by19941204.github.io/today-i-said/en/)
 - [Let Claude Code, Codex or any AI agent read what you said at home](https://by19941204.github.io/today-i-said/en/agents.html)
+- [Transcribe only my voice and ignore the TV: tested on a Mac](https://by19941204.github.io/today-i-said/en/only-my-voice.html)
 - [Claude Code diary: a journal written from what you said that day](https://by19941204.github.io/today-i-said/en/claude-code.html)
 - [Keep a diary without writing: let AI turn your day into one](https://by19941204.github.io/today-i-said/en/diary.html)
 - [AI prompts for a record of your day: diary, to-dos, weekly review](https://by19941204.github.io/today-i-said/en/prompts.html)
@@ -118,7 +119,7 @@ Today I Saidは、家での会話を一日中聞き取り、Macの中だけ（�
 - 最初に一度だけ、笑い話をひとつ声に出して読みます。1分もかからずに、あなたの声を覚えます。
 - 同意してくれた家族にも、それぞれの名前で読んでもらいます。
 - あとは、いつもどおり話すだけです。話し声がしたときだけ録音し、誰が何を話したかを残します。
-- 1日分が1つのテキストファイルになります。AIにコピーして渡すか、AIが読める同期フォルダに保存してください。
+- 1日分が1つのテキストファイルになります。ボタンひとつで1日分をコピーしてAIに貼るか、AIが読める同期フォルダに保存してください。
 
 ### できないこと
 
@@ -131,6 +132,7 @@ Today I Saidは、家での会話を一日中聞き取り、Macの中だけ（�
 
 - [家で話したことを一日中自動で文字起こし、AIエージェントが読める無料Macアプリ｜Today I Said](https://by19941204.github.io/today-i-said/ja/)
 - [Claude CodeやCodexなどのAIエージェントに、家での会話の記録を読ませる方法](https://by19941204.github.io/today-i-said/ja/agents.html)
+- [テレビの声を除いて、自分の声だけを文字起こしする方法：Macで試した結果](https://by19941204.github.io/today-i-said/ja/only-my-voice.html)
 - [Claude Codeで日記を自動で書く：その日に話したことから](https://by19941204.github.io/today-i-said/ja/claude-code.html)
 - [書かない日記：一日に話したことを、AIで日記にする方法](https://by19941204.github.io/today-i-said/ja/diary.html)
 - [一日の記録に使うAIプロンプト：日記、やることリスト、前に話したことの確認、週の振り返り](https://by19941204.github.io/today-i-said/ja/prompts.html)
@@ -189,7 +191,7 @@ Today I Said 是免费的 Mac 应用：全天听你和家里人在家说的话�
 - 第一次打开，照着屏幕把一小段话（一个小笑话）念一遍。不到一分钟，它就认识你的声音了。
 - 家里人愿意的话，也各念一遍，写上自己的名字。
 - 然后照常说话。有人说话才录，谁说了什么分开记。
-- 每天变成一个文字文件。复制给 AI，或者存到 AI 能读的同步文件夹里。
+- 每天变成一个文字文件。点一下就能复制一整天，贴给 AI；也可以存到 AI 能读的同步文件夹里。
 
 ### 限制
 
@@ -202,6 +204,7 @@ Today I Said 是免费的 Mac 应用：全天听你和家里人在家说的话�
 
 - [免费离线的 Mac 语音转文字应用：全天记下在家说的话，给 AI agent 读 | Today I Said](https://by19941204.github.io/today-i-said/zh/)
 - [让 Claude Code、Codex 等 AI agent 读到你每天在家说的话](https://by19941204.github.io/today-i-said/zh/agents.html)
+- [只把自己的话转成文字，不记电视：在 Mac 上实测](https://by19941204.github.io/today-i-said/zh/only-my-voice.html)
 - [用 Claude Code 自动写日记：根据当天说过的话](https://by19941204.github.io/today-i-said/zh/claude-code.html)
 - [不用动手写的日记：把一天说的话，用 AI 写成日记](https://by19941204.github.io/today-i-said/zh/diary.html)
 - [AI 提示词：用一天的记录写日记、理待办、查说过的话、做周回顾](https://by19941204.github.io/today-i-said/zh/prompts.html)

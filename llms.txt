@@ -23,7 +23,7 @@
 - Read a short, funny passage aloud, just once. The app learns your voice in under a minute.
 - Have each family member who agrees read it too, under their own name.
 - Talk as usual. It records only when someone speaks, and writes down who said what.
-- Each day becomes one text file. Copy it to an AI, or save it in a synced folder that your AI can read.
+- Each day becomes one text file. Copy the whole day with one button and paste it into an AI, or save it in a synced folder that your AI can read.
 
 ## Made for the Mac that is always on
 - A Mac mini at home is a good fit: it stays on, so it can listen all day. Plug in a microphone, set the app to open at login, and leave it.
@@ -46,6 +46,7 @@
 
 ## Guides
 - [Let Claude Code, Codex or any AI agent read what you said at home](https://by19941204.github.io/today-i-said/en/agents.html): Give any AI agent a daily text record of what you and your family said at home. How to connect it, a note to give the agent, what to ask, and a real test. Free Mac app.
+- [Transcribe only my voice and ignore the TV: tested on a Mac](https://by19941204.github.io/today-i-said/en/only-my-voice.html): Noise reduction does not know who is talking. To write down only your voice, an app has to learn it first. How that works on a Mac, and a test that shows where it fails.
 - [Claude Code diary: a journal written from what you said that day](https://by19941204.github.io/today-i-said/en/claude-code.html): How to have Claude Code write your diary or journal from daily text files: a tested prompt, a daily schedule, and what is sent to Anthropic.
 - [Keep a diary without writing: let AI turn your day into one](https://by19941204.github.io/today-i-said/en/diary.html): Keep a text record of what you say at home, then ask any AI for a diary based only on it. Steps, a sample day, and a prompt you can copy. Uses a free Mac app.
 - [AI prompts for a record of your day: diary, to-dos, weekly review](https://by19941204.github.io/today-i-said/en/prompts.html): Six prompts for a text record of what was said at home, each tried on the same three made-up days, with the real answers and the mistakes. Works with any AI.
@@ -57,6 +58,7 @@
 - [Is an always-on recording app safe? Three checks you can run](https://by19941204.github.io/today-i-said/en/check.html): What an always-on recording app can and cannot do on your Mac, and three checks you can run yourself: turn off the internet, read its permissions, look in the folder.
 - [Qwen3-ASR 1.7B vs Cohere Transcribe 2.0, tested on a Mac mini](https://by19941204.github.io/today-i-said/en/accuracy.html): Error rates of two open speech models on 229 public recordings in Chinese, Japanese, English and Spanish, with room echo and noise added. Method and limits included.
 - [Claude CodeやCodexなどのAIエージェントに、家での会話の記録を読ませる方法](https://by19941204.github.io/today-i-said/ja/agents.html): 自分と家族が家で話したことの記録を、どのAIエージェントでも読めるようにする方法。つなぎ方、エージェントに渡す説明、頼み方、実際に試した結果。無料のMacアプリを使います。
+- [テレビの声を除いて、自分の声だけを文字起こしする方法：Macで試した結果](https://by19941204.github.io/today-i-said/ja/only-my-voice.html): ノイズ除去では、誰が話しているかまではわかりません。自分の声だけを文字にするには、先に声を覚えさせます。Macでの仕組みと、うまくいかない場面までわかるテスト結果です。
 - [Claude Codeで日記を自動で書く：その日に話したことから](https://by19941204.github.io/today-i-said/ja/claude-code.html): 1日1つのテキストファイルをClaude Codeに読ませて日記を書かせる方法。プロンプト、日英中で6回試した結果、毎日動かす方法、Anthropicに送られるものまで。
 - [書かない日記：一日に話したことを、AIで日記にする方法](https://by19941204.github.io/today-i-said/ja/diary.html): 家で話したことを文字で残し、その記録だけをもとにAIに日記を書いてもらう方法。手順、一日の例、そのまま使える指示文つき。無料のMacアプリを使います。
 - [一日の記録に使うAIプロンプト：日記、やることリスト、前に話したことの確認、週の振り返り](https://by19941204.github.io/today-i-said/ja/prompts.html): 家で話したことのテキスト記録に使える6つのプロンプト。同じ3日分の作り話で試し、実際の答えと間違いも載せました。どのAIでも使えます。
@@ -68,6 +70,7 @@
 - [ずっと聞いているMacアプリは安全？ 自分でできる3つの確認](https://by19941204.github.io/today-i-said/ja/check.html): いつも聞いているアプリが、Macで何ができて何ができないのか。ネットを切る、権限を読む、フォルダを見る。自分でできる3つの確認方法です。
 - [Qwen3-ASR 1.7BとCohere Transcribe 2.0を比較：Mac miniで測った日本語の誤り率](https://by19941204.github.io/today-i-said/ja/accuracy.html): 公開されている録音229本（日本語、中国語、英語、スペイン語）に部屋の響きと雑音を加え、2つの音声認識モデルの誤り率を測りました。方法と限界も載せています。
 - [让 Claude Code、Codex 等 AI agent 读到你每天在家说的话](https://by19941204.github.io/today-i-said/zh/agents.html): 把你和家里人在家说的话留成每天一份的文字，让任何一个 AI agent 来读。怎么接、给 agent 的说明、怎么问，还有一次真实测试。用的是免费的 Mac 应用。
+- [只把自己的话转成文字，不记电视：在 Mac 上实测](https://by19941204.github.io/today-i-said/zh/only-my-voice.html): 降噪分不出是谁在说话。想只记自己的声音，得先让应用认识你的声音。这里讲 Mac 上怎么做到，还有一次测试，连它在什么情况下会记错都写出来。
 - [用 Claude Code 自动写日记：根据当天说过的话](https://by19941204.github.io/today-i-said/zh/claude-code.html): 让 Claude Code 读每天一个的文字文件，替你写日记：提示词、中日英三种语言试了六次的结果、怎么每天自动跑、哪些内容会发给 Anthropic。
 - [不用动手写的日记：把一天说的话，用 AI 写成日记](https://by19941204.github.io/today-i-said/zh/diary.html): 先把在家说的话留成文字，再让 AI 只根据这份记录写日记。有步骤、一天的样子，和可以直接复制的提示词。用的是免费的 Mac 应用。
 - [AI 提示词：用一天的记录写日记、理待办、查说过的话、做周回顾](https://by19941204.github.io/today-i-said/zh/prompts.html): 六条提示词，用在家里说话的文字记录上。都在同样三天的虚构记录上试过，附真实回答和出的错。哪个 AI 都能用。
@@ -91,7 +94,7 @@
 - Does it record my family? Only those who read the passage themselves. Their lines start with their name, and you can delete their voice at any time. Others are not written down by default, but tell everyone you live with that the app is on.
 - Is it always listening? Yes, while it is on. The menu bar icon and the orange microphone dot in macOS show it. You can pause for an hour, until morning, or until you resume.
 - What about passwords said aloud? The app tries to hide things that sound like passwords and codes. It cannot catch all of them, so avoid saying them aloud.
-- Can my AI agent read it? Yes. Give the agent access to the folder, on your Mac or through a synced drive. Each day is one plain .txt file. The guides on this page include a short note you can give the agent.
+- Can my AI agent read it? Yes. Give the agent access to the folder, on your Mac or through a synced drive. Each day is one plain .txt file. In Settings, one button puts a short note next to the files that tells the agent how to read them.
 - Which AI can read the record? Any that takes text, such as ChatGPT, Claude, Gemini or a model on your own Mac. The files are plain .txt, so you can switch at any time.
 - How is it different from a voice recorder or a meeting app? Most voice recorders are started by hand and keep the sound. Some also turn it into text. Meeting apps are made for calls. This app stays on at home, keeps no sound, and gives you one text file a day with times and names.
 - Does it work offline? Yes. The speech models are inside the app, so it needs no internet. That is also why it is large.
