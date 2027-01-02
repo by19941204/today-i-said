@@ -1,0 +1,9 @@
+recordings,clips,unit,qwen3_asr_1_7b_percent,cohere_transcribe_2_0_percent,both_as_in_today_i_said_percent
+"Chinese, meetings",30,character,7.0,11.5,7.0
+"Chinese, online videos",24,character,9.0,24.7,9.0
+"Chinese chat mixed with English",24,character,20.3,26.9,22.8
+"Chinese, read aloud",40,character,5.6,11.9,5.6
+"Japanese, TV",48,character,21.9,5.8,5.8
+"Japanese, read aloud",35,character,18.8,5.6,5.6
+"Spanish, read aloud",18,word,7.9,4.0,4.0
+"English, read aloud",10,word,1.4,1.4,1.4

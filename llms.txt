@@ -1,14 +1,14 @@
 # Today I Said
 
-> Today I Said is a free Mac app that turns what you and your family say at home into one text file a day, with times and names. Any AI agent can read it for a diary, to-dos or recall. It works offline.
+> Today I Said is a free Mac app that listens at home all day, transcribes what you and your family say, offline, and saves one text file a day with times and names. Any AI agent can read it.
 
 ## What it is for
 - AI agents can already read your mail, calendar and files. What you said at home is in none of them.
-- With this record, an agent can look up everything you said in a day and which conversations took place at home.
-- There is nothing to export and nothing to connect to. An agent that can open a file can read your day, tonight or a year from now.
+- With this record, an agent can look up what you said during the day and what was talked about at home.
+- There is nothing to export. An agent on your Mac opens the folder. An agent in the cloud reads it through a synced folder, such as Google Drive. The files are plain text, so they will still open years from now.
 
 ## It only records
-- As it was said. No summary, no rewriting, no scores. Each line is a time, who spoke, and what they said. Speech recognition does make mistakes, and things that sound like passwords are hidden.
+- As it was said. No summary, no rewriting, no scores. Each line is a time and what was said. Once a second person has read the passage, each line also starts with a name. Speech recognition does make mistakes, and things that sound like passwords are hidden.
 - One plain text file a day, in the folder you choose.
 - Any model can use it. There is no AI assistant in the app. Which one you use, and what you ask, is up to you. If you switch later, the record stays the same.
 
@@ -20,17 +20,17 @@
 - Do it every night. An agent that runs on a schedule can read the day's file by itself.
 
 ## How it works
-- Read one joke aloud once. The app learns your voice in under a minute.
+- Read a short, funny passage aloud, just once. The app learns your voice in under a minute.
 - Have each family member who agrees read it too, under their own name.
 - Talk as usual. It records only when someone speaks, and writes down who said what.
 - Each day becomes one text file. Copy it to an AI, or save it in a synced folder that your AI can read.
 
 ## Made for the Mac that is always on
 - A Mac mini at home is a good fit: it stays on, so it can listen all day. Plug in a microphone, set the app to open at login, and leave it.
-- It also works on any other Mac with Apple silicon.
+- It also works on any other Mac with Apple silicon. While it listens, the Mac does not go to sleep by itself, so keep a MacBook plugged in.
 
 ## Good to know
-- The TV, music and people who have not read the passage are left out by default. You can turn them on. Their lines then have no name and mix with yours.
+- The TV, music and people who have not read the passage are left out by default. If you want them too, get the consent of everyone nearby, then turn on “Also save the TV and people without a voice profile” in Settings. Those lines have no name and mix with yours. Even with it off, a short remark made right between two sentences of yours can end up in your line.
 - It is not perfect. A line from the TV can slip in, two similar voices can be mixed up, and speech far from the microphone can be missed.
 - Speech becomes text on your Mac, and the recording is then deleted. No account and no server.
 - It handles Chinese, Japanese and English in the same day, without switching. Other languages may work but are less tested.
@@ -42,41 +42,55 @@
 
 ## Free to use
 - There are no ads, in-app purchases or subscriptions, and you do not need an account.
-- It was sent to Apple for review on January 2, 2027, and cannot be downloaded yet. It will come to the Mac App Store first in Japan, Singapore, Malaysia, the UK, Canada and Australia.
+- It was sent to Apple for review on January 2, 2027, and cannot be downloaded yet. Once approved, it will come to the Mac App Store first in Japan, Singapore, Malaysia, the UK, Canada and Australia.
 
 ## Guides
-- [How to let your AI agents read what was said at home](https://by19941204.github.io/today-i-said/en/agents.html): Give any AI agent a daily text record of what you and your family said at home. How to connect it, a note to give the agent, what to ask, and a real test. Free Mac app.
-- [How to turn what you say all day into a diary with AI](https://by19941204.github.io/today-i-said/en/diary.html): Keep a text record of what you say at home, then ask any AI for a diary based only on it. Steps, a sample day, and a prompt you can copy. Uses a free Mac app.
-- [5 ways to keep a record of what is said at home, compared](https://by19941204.github.io/today-i-said/en/compare.html): Voice memos, dictation, meeting apps, wearable recorders and an always-on Mac app: how each starts, what you get, and when each is the better choice.
-- [Use a Mac mini as an always-on voice log at home](https://by19941204.github.io/today-i-said/en/mac-mini.html): A Mac mini that stays on can write down what is said at home, offline and free. What you need, how to set it up, and how much of the Mac it used in our test.
-- [Offline speech recognition on a Mac: what we measured](https://by19941204.github.io/today-i-said/en/accuracy.html): Error rates of two open speech models on 229 public recordings in Chinese, Japanese, English and Spanish, with room echo and noise added. Method and limits included.
-- [家で話したことを、AIエージェントに読ませる方法](https://by19941204.github.io/today-i-said/ja/agents.html): 自分と家族が家で話したことの記録を、どのAIエージェントでも読めるようにする方法。つなぎ方、エージェントに渡す説明、頼み方、実際に試した結果。無料のMacアプリを使います。
-- [一日に話したことを、AIで日記にする方法](https://by19941204.github.io/today-i-said/ja/diary.html): 家で話したことを文字で残し、その記録だけをもとにAIに日記を書いてもらう方法。手順、一日の例、そのまま使える指示文つき。無料のMacアプリを使います。
-- [家で話したことを記録する5つの方法を比べる](https://by19941204.github.io/today-i-said/ja/compare.html): ボイスメモ、音声入力、会議アプリ、身に着ける録音機、つけたままのMacアプリ。始め方、残るもの、どんな人に向くかを比べました。
-- [Mac miniを、家の会話をいつも書き留める記録係にする](https://by19941204.github.io/today-i-said/ja/mac-mini.html): つけたままのMac miniで、家で話したことをオフライン、無料で文字に残す方法。必要なもの、設定、実際に測ったMacの負荷を紹介します。
-- [Macのオフライン音声認識を実際に測った結果](https://by19941204.github.io/today-i-said/ja/accuracy.html): 公開されている録音229本（日本語、中国語、英語、スペイン語）に部屋の響きと雑音を加え、2つの音声認識モデルの誤り率を測りました。方法と限界も載せています。
-- [怎么让你的 AI agent 读到家里说过的话](https://by19941204.github.io/today-i-said/zh/agents.html): 把你和家里人在家说的话留成每天一份的文字，让任何一个 AI agent 来读。怎么接、给 agent 的说明、怎么问，还有一次真实测试。用的是免费的 Mac 应用。
-- [怎么把一天说的话，用 AI 写成日记](https://by19941204.github.io/today-i-said/zh/diary.html): 先把在家说的话留成文字，再让 AI 只根据这份记录写日记。有步骤、一天的样子，和可以直接复制的提示词。用的是免费的 Mac 应用。
-- [记录在家说的话，5 种办法对比](https://by19941204.github.io/today-i-said/zh/compare.html): 语音备忘录、听写、会议软件、随身录音设备、一直开着的 Mac 应用：怎么开始、留下什么、各自适合谁。
-- [用 Mac mini 做家里一直开着的语音记录](https://by19941204.github.io/today-i-said/zh/mac-mini.html): 让一直开着的 Mac mini 把家里说的话写成文字，不联网，免费。需要什么、怎么设置，以及我们实测它占用多少电脑资源。
-- [Mac 离线语音识别实测：中文、日语、英语错多少](https://by19941204.github.io/today-i-said/zh/accuracy.html): 用 229 段公开的真人录音，加上房间回声和杂音，测了两个开源语音模型在中文、日语、英语、西班牙语上的错误率。附方法和局限。
+- [Let Claude Code, Codex or any AI agent read what you said at home](https://by19941204.github.io/today-i-said/en/agents.html): Give any AI agent a daily text record of what you and your family said at home. How to connect it, a note to give the agent, what to ask, and a real test. Free Mac app.
+- [Keep a diary without writing: let AI turn your day into one](https://by19941204.github.io/today-i-said/en/diary.html): Keep a text record of what you say at home, then ask any AI for a diary based only on it. Steps, a sample day, and a prompt you can copy. Uses a free Mac app.
+- [AI prompts for a record of your day: diary, to-dos, weekly review](https://by19941204.github.io/today-i-said/en/prompts.html): Six prompts for a text record of what was said at home, each tried on the same three made-up days, with the real answers and the mistakes. Works with any AI.
+- [Mac mini always on? Use it as a voice log for your AI agent](https://by19941204.github.io/today-i-said/en/mac-mini.html): A Mac mini that stays on can write down what is said at home, offline and free. What you need, how to set it up, and how much of the Mac it used in our test.
+- [Does the Mac mini have a microphone? No. What to use instead](https://by19941204.github.io/today-i-said/en/microphone.html): No Mac mini or Mac Studio has a built-in microphone. How to use an iPhone as the microphone, when a USB microphone is better, and where to put it so speech is understood.
+- [All-day voice recorders compared: Plaud, Bee, Omi, Mac apps](https://by19941204.github.io/today-i-said/en/compare.html): What it costs to have a whole day of talk turned into text: Plaud, Bee, Omi, Fieldy, Mori, Pocket, screenpipe, Sondine and a free Mac app. First-year prices, where speech becomes text, what is kept.
+- [Limitless Pendant and Rewind alternatives for talk at home](https://by19941204.github.io/today-i-said/en/limitless.html): What happened to Limitless and Rewind after Meta bought the company, and what to use instead: a wearable, a screen recorder, or a free Mac app that writes down what is said at home.
+- [Is an always-on recording app safe? Three checks you can run](https://by19941204.github.io/today-i-said/en/check.html): What an always-on recording app can and cannot do on your Mac, and three checks you can run yourself: turn off the internet, read its permissions, look in the folder.
+- [Qwen3-ASR 1.7B vs Cohere Transcribe 2.0, tested on a Mac mini](https://by19941204.github.io/today-i-said/en/accuracy.html): Error rates of two open speech models on 229 public recordings in Chinese, Japanese, English and Spanish, with room echo and noise added. Method and limits included.
+- [Claude CodeやCodexなどのAIエージェントに、家での会話の記録を読ませる方法](https://by19941204.github.io/today-i-said/ja/agents.html): 自分と家族が家で話したことの記録を、どのAIエージェントでも読めるようにする方法。つなぎ方、エージェントに渡す説明、頼み方、実際に試した結果。無料のMacアプリを使います。
+- [書かない日記：一日に話したことを、AIで日記にする方法](https://by19941204.github.io/today-i-said/ja/diary.html): 家で話したことを文字で残し、その記録だけをもとにAIに日記を書いてもらう方法。手順、一日の例、そのまま使える指示文つき。無料のMacアプリを使います。
+- [一日の記録に使うAIプロンプト：日記、やることリスト、前に話したことの確認、週の振り返り](https://by19941204.github.io/today-i-said/ja/prompts.html): 家で話したことのテキスト記録に使える6つのプロンプト。同じ3日分の作り話で試し、実際の答えと間違いも載せました。どのAIでも使えます。
+- [常時起動のMac miniの使い道：家の会話を記録して、AIエージェントに渡す](https://by19941204.github.io/today-i-said/ja/mac-mini.html): 常時起動（つけっぱなし）のMac miniで、家で話したことをオフライン、無料で文字に残す方法。必要なもの、設定、実際に測ったMacの負荷を紹介します。
+- [Mac miniにマイクはある？ ありません。代わりに使えるもの](https://by19941204.github.io/today-i-said/ja/microphone.html): Mac miniとMac Studioには、どのモデルにもマイクが内蔵されていません。iPhoneをマイクにする方法、USBマイクのほうがよい場合、聞き取りやすい置き場所を説明します。
+- [一日中の会話を自動で文字起こしする方法を比較：Plaud、Bee、Omi、Macアプリ](https://by19941204.github.io/today-i-said/ja/compare.html): 一日の会話をまるごと文字起こしすると、いくらかかるか。Plaud、Bee、Omi、Fieldy、Mori、Pocket、screenpipe、Sondineと無料のMacアプリを、初年度の費用、文字にする場所、音声の扱いで比べました。
+- [Limitless PendantとRewindの代わりになるもの：家での会話を残すなら](https://by19941204.github.io/today-i-said/ja/limitless.html): Metaによる買収のあと、LimitlessとRewindがどうなったか。代わりに何を使うか。身に着ける機器、画面の記録、家での会話を書き留める無料のMacアプリから選べます。
+- [ずっと聞いているMacアプリは安全？ 自分でできる3つの確認](https://by19941204.github.io/today-i-said/ja/check.html): いつも聞いているアプリが、Macで何ができて何ができないのか。ネットを切る、権限を読む、フォルダを見る。自分でできる3つの確認方法です。
+- [Qwen3-ASR 1.7BとCohere Transcribe 2.0を比較：Mac miniで測った日本語の誤り率](https://by19941204.github.io/today-i-said/ja/accuracy.html): 公開されている録音229本（日本語、中国語、英語、スペイン語）に部屋の響きと雑音を加え、2つの音声認識モデルの誤り率を測りました。方法と限界も載せています。
+- [让 Claude Code、Codex 等 AI agent 读到你每天在家说的话](https://by19941204.github.io/today-i-said/zh/agents.html): 把你和家里人在家说的话留成每天一份的文字，让任何一个 AI agent 来读。怎么接、给 agent 的说明、怎么问，还有一次真实测试。用的是免费的 Mac 应用。
+- [不用动手写的日记：把一天说的话，用 AI 写成日记](https://by19941204.github.io/today-i-said/zh/diary.html): 先把在家说的话留成文字，再让 AI 只根据这份记录写日记。有步骤、一天的样子，和可以直接复制的提示词。用的是免费的 Mac 应用。
+- [AI 提示词：用一天的记录写日记、理待办、查说过的话、做周回顾](https://by19941204.github.io/today-i-said/zh/prompts.html): 六条提示词，用在家里说话的文字记录上。都在同样三天的虚构记录上试过，附真实回答和出的错。哪个 AI 都能用。
+- [Mac mini 一直开着能做什么：把在家说的话记下来，交给 AI agent](https://by19941204.github.io/today-i-said/zh/mac-mini.html): 让一直开着的 Mac mini 把家里说的话写成文字，不联网，免费。需要什么、怎么设置，以及我们实测它占用多少电脑资源。
+- [Mac mini 有麦克风吗？没有。可以用什么代替](https://by19941204.github.io/today-i-said/zh/microphone.html): 所有 Mac mini 和 Mac Studio 都没有内置麦克风。怎么把 iPhone 当麦克风用，什么时候该买 USB 麦克风，放在哪里才听得清。
+- [一整天说的话怎么变成文字：Plaud、Bee、Omi 和 Mac 应用对比](https://by19941204.github.io/today-i-said/zh/compare.html): 把一天说的话全变成文字，要花多少钱？对比 Plaud、Bee、Omi、Fieldy、Mori、Pocket、screenpipe、Sondine 和一个免费的 Mac 应用：第一年的费用、在哪里转文字、声音留不留。
+- [Limitless Pendant 和 Rewind 的替代：在家说的话用什么记](https://by19941204.github.io/today-i-said/zh/limitless.html): Meta 收购之后，Limitless 和 Rewind 怎么样了，现在可以换什么：随身设备、屏幕记录，或者一个把在家说的话写下来的免费 Mac 应用。
+- [一直开着麦克风的 Mac 应用安全吗？三个自己能做的检查](https://by19941204.github.io/today-i-said/zh/check.html): 一个一直在听的应用，在你的 Mac 上能做什么、不能做什么。三个自己就能做的检查：断网、看权限、看文件夹。
+- [Qwen3-ASR 1.7B 和 Cohere Transcribe 2.0 对比：Mac mini 实测中文、日语、英语错字率](https://by19941204.github.io/today-i-said/zh/accuracy.html): 用 229 段公开的真人录音，加上房间回声和杂音，测了两个开源语音模型在中文、日语、英语、西班牙语上的错误率。附方法和局限。
 
 ## Questions
+- Is there a free Mac app that transcribes what I say all day, offline? Yes, Today I Said does this on a Mac with Apple silicon and macOS 26 or later. It starts by itself when someone speaks and saves one text file a day. It was sent to Apple for review on January 2, 2027, and cannot be downloaded yet. Once approved, it will come to the Mac App Store first in Japan, Singapore, Malaysia, the UK, Canada and Australia.
+- Can it write down only my voice and ignore the TV? Yes, that is the default. You read one short passage aloud, and it keeps only voices that have done so. It is not perfect: a TV line in a similar voice can slip in.
 - Is there an AI in the app that writes my diary? No. The app only keeps the record. For the diary, use any AI you like: copy the day's text to it, or let it read the folder. The text is then handled under that assistant's own privacy policy.
 - Does it upload my voice? No. Speech is turned into text on your Mac, and the app has no server. If you choose a folder that syncs, such as Google Drive or iCloud Drive, that service receives the text files, never the sound.
-- Are recordings kept? No. Each recording is deleted as soon as it becomes text. If it could not be turned into text, it is deleted within a day.
+- Are recordings kept? No. Each recording is deleted as soon as it becomes text. If it could not be turned into text, it is deleted within a day, or the next time the app opens if it was closed.
 - Does it record my family? Only those who read the passage themselves. Their lines start with their name, and you can delete their voice at any time. Others are not written down by default, but tell everyone you live with that the app is on.
 - Is it always listening? Yes, while it is on. The menu bar icon and the orange microphone dot in macOS show it. You can pause for an hour, until morning, or until you resume.
 - What about passwords said aloud? The app tries to hide things that sound like passwords and codes. It cannot catch all of them, so avoid saying them aloud.
 - Can my AI agent read it? Yes. Give the agent access to the folder, on your Mac or through a synced drive. Each day is one plain .txt file. The guides on this page include a short note you can give the agent.
 - Which AI can read the record? Any that takes text, such as ChatGPT, Claude, Gemini or a model on your own Mac. The files are plain .txt, so you can switch at any time.
-- How is it different from a voice recorder or a meeting app? A voice recorder keeps sound that you start by hand and have to play back. Meeting apps are made for calls. This app stays on at home, keeps no sound, and gives you one text file a day with times and names.
+- How is it different from a voice recorder or a meeting app? Most voice recorders are started by hand and keep the sound. Some also turn it into text. Meeting apps are made for calls. This app stays on at home, keeps no sound, and gives you one text file a day with times and names.
 - Does it work offline? Yes. The speech models are inside the app, so it needs no internet. That is also why it is large.
-- Which languages does it understand? Chinese, Japanese and English, mixed as you like. Others may work but have been tested less.
-- How accurate is it? It makes mistakes, more often with casual speech, background noise or a distant microphone. Put the microphone close to where you talk.
+- Which languages does it understand? Chinese, Japanese and English. You can use all three on the same day without changing a setting. Casual chat that mixes Chinese and English had about 23% errors in our test. Other languages may work but have been tested less.
+- How accurate is it? In our own test of 229 public recordings with room echo and noise added, text read aloud had 1.4 to 5.6% errors, Chinese meetings 7.0%, and casual chat mixing Chinese and English 22.8%. Your room will differ. Put the microphone close to where you talk.
 - Is it legal to record at home? It depends on where you live. In some places one person's consent is enough, in others everyone must agree, and recording a conversation that you take no part in is often an offence. Add only people who agree, tell visitors, and pause when someone asks. This is general information, not legal advice.
 - Is it free? Yes, the app is free to use. There are no ads, in-app purchases or subscriptions, and you do not need an account.
-- Where can I get it? It was sent to Apple for review on January 2, 2027, and cannot be downloaded yet. It will come to the Mac App Store first in Japan, Singapore, Malaysia, the UK, Canada and Australia.
+- Where can I get it? It was sent to Apple for review on January 2, 2027, and cannot be downloaded yet. Once approved, it will come to the Mac App Store first in Japan, Singapore, Malaysia, the UK, Canada and Australia.
 
 ## Pages
 - [English: Home](https://by19941204.github.io/today-i-said/en/)
