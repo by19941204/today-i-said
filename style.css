@@ -6,4 +6,4 @@ a{color:var(--link);overflow-wrap:anywhere}nav a[aria-current]{color:var(--text)
 p{margin:0 0 14px}ul,ol{margin:0;padding-left:24px}li{margin-bottom:8px}.lead{font-size:19px}.soft,footer{color:var(--soft);font-size:15px}footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line)}
 pre{margin:0 0 14px;padding:16px 18px;border:1px solid var(--line);border-radius:10px;font:15px/1.65 ui-monospace,Menlo,"Hiragino Sans","PingFang SC",monospace;white-space:pre-wrap;overflow-wrap:anywhere}
 .wide{overflow-x:auto;margin:0 0 14px}table{border-collapse:collapse;font-size:15px;line-height:1.5;min-width:600px;width:100%}table.few{min-width:0}th a{overflow-wrap:normal}th,td{text-align:left;vertical-align:top;padding:10px 14px 10px 0;border-bottom:1px solid var(--line)}th{font-weight:600}
-img.shot{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;margin:24px 0 0}
+img.shot,video.shot{width:100%;height:auto;border:1px solid var(--line);border-radius:10px;margin:24px 0 0}

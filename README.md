@@ -29,7 +29,9 @@ Tuesday, December 29, 2026
 20:52  Me: I actually got a lot done today. That feels good.
 ```
 
-![Today I Said](en/app.png)
+![Lines of a day appear one by one with time and name. Then an AI agent answers “What do I need to do?” with three items, and the lines they came from are marked.](en/demo.gif)
+
+The app's real window, shortened, with a made-up day. No sound. The green marks were added for the video. The agent's answer is an example: the app includes no AI agent. If yours runs in the cloud, the text is sent there.
 
 ### Use it with an AI agent
 
@@ -58,8 +60,10 @@ Tuesday, December 29, 2026
 
 - [Free Mac app that transcribes what is said at home, for your AI agents | Today I Said](https://by19941204.github.io/today-i-said/en/)
 - [Let Claude Code, Codex or any AI agent read what you said at home](https://by19941204.github.io/today-i-said/en/agents.html)
+- [Claude Code diary: a journal written from what you said that day](https://by19941204.github.io/today-i-said/en/claude-code.html)
 - [Keep a diary without writing: let AI turn your day into one](https://by19941204.github.io/today-i-said/en/diary.html)
 - [AI prompts for a record of your day: diary, to-dos, weekly review](https://by19941204.github.io/today-i-said/en/prompts.html)
+- [AGENTS.md or CLAUDE.md for personal notes: a tested template](https://by19941204.github.io/today-i-said/en/agents-md.html)
 - [Mac mini always on? Use it as a voice log for your AI agent](https://by19941204.github.io/today-i-said/en/mac-mini.html)
 - [Does the Mac mini have a microphone? No. What to use instead](https://by19941204.github.io/today-i-said/en/microphone.html)
 - [All-day voice recorders compared: Plaud, Bee, Omi, Mac apps](https://by19941204.github.io/today-i-said/en/compare.html)
@@ -96,7 +100,9 @@ Today I Saidは、家での会話を一日中聞き取り、Macの中だけ（�
 20:52  自分：今日はけっこう片づいた。気持ちいいな。
 ```
 
-![Today I Said](ja/app.png)
+![一日の発言が、時刻と名前つきで1行ずつ現れます。次にAIエージェントが「私がやることは？」に3つ答え、元になった行に色が付きます。](ja/demo.gif)
+
+画面は実際のアプリ（余白を詰めています）、中身は作り話です。音は出ません。緑の印は動画用に付けました。エージェントの答えは使い方の例で、AIエージェントはアプリに入っていません。クラウドのエージェントを使うと、文字はそこに送られます。
 
 ### AIエージェントで使う
 
@@ -125,11 +131,13 @@ Today I Saidは、家での会話を一日中聞き取り、Macの中だけ（�
 
 - [家で話したことを一日中自動で文字起こし、AIエージェントが読める無料Macアプリ｜Today I Said](https://by19941204.github.io/today-i-said/ja/)
 - [Claude CodeやCodexなどのAIエージェントに、家での会話の記録を読ませる方法](https://by19941204.github.io/today-i-said/ja/agents.html)
+- [Claude Codeで日記を自動で書く：その日に話したことから](https://by19941204.github.io/today-i-said/ja/claude-code.html)
 - [書かない日記：一日に話したことを、AIで日記にする方法](https://by19941204.github.io/today-i-said/ja/diary.html)
 - [一日の記録に使うAIプロンプト：日記、やることリスト、前に話したことの確認、週の振り返り](https://by19941204.github.io/today-i-said/ja/prompts.html)
+- [個人の記録に使うAGENTS.md（CLAUDE.md）のひな形：あるときとないときを比べた](https://by19941204.github.io/today-i-said/ja/agents-md.html)
 - [常時起動のMac miniの使い道：家の会話を記録して、AIエージェントに渡す](https://by19941204.github.io/today-i-said/ja/mac-mini.html)
 - [Mac miniにマイクはある？ ありません。代わりに使えるもの](https://by19941204.github.io/today-i-said/ja/microphone.html)
-- [一日中の会話を自動で文字起こしする方法を比較：Plaud、Bee、Omi、Macアプリ](https://by19941204.github.io/today-i-said/ja/compare.html)
+- [一日中録音して文字起こしする方法を比較：Plaud、Bee、Omi、Macアプリ](https://by19941204.github.io/today-i-said/ja/compare.html)
 - [Limitless PendantとRewindの代わりになるもの：家での会話を残すなら](https://by19941204.github.io/today-i-said/ja/limitless.html)
 - [ずっと聞いているMacアプリは安全？ 自分でできる3つの確認](https://by19941204.github.io/today-i-said/ja/check.html)
 - [Qwen3-ASR 1.7BとCohere Transcribe 2.0を比較：Mac miniで測った日本語の誤り率](https://by19941204.github.io/today-i-said/ja/accuracy.html)
@@ -163,7 +171,9 @@ Today I Said 是免费的 Mac 应用：全天听你和家里人在家说的话�
 20:52  我：今天其实做了不少事，挺舒服的。
 ```
 
-![Today I Said](zh/app.png)
+![一天里说的话带着时间和名字一句句出现。然后 AI agent 回答“我有什么事要做？”，列出三件事，并标出依据的是哪几句。](zh/demo.gif)
+
+画面是应用的真实窗口（截短了空白），内容是编的，没有声音。绿色标记是为视频加的。agent 的回答是用法示例，应用里不带 agent。如果你的 agent 在云端，文字会发到那里。
 
 ### 交给 AI agent 用
 
@@ -192,11 +202,13 @@ Today I Said 是免费的 Mac 应用：全天听你和家里人在家说的话�
 
 - [免费离线的 Mac 语音转文字应用：全天记下在家说的话，给 AI agent 读 | Today I Said](https://by19941204.github.io/today-i-said/zh/)
 - [让 Claude Code、Codex 等 AI agent 读到你每天在家说的话](https://by19941204.github.io/today-i-said/zh/agents.html)
+- [用 Claude Code 自动写日记：根据当天说过的话](https://by19941204.github.io/today-i-said/zh/claude-code.html)
 - [不用动手写的日记：把一天说的话，用 AI 写成日记](https://by19941204.github.io/today-i-said/zh/diary.html)
 - [AI 提示词：用一天的记录写日记、理待办、查说过的话、做周回顾](https://by19941204.github.io/today-i-said/zh/prompts.html)
+- [给个人笔记用的 AGENTS.md（CLAUDE.md）：一份实测过的模板](https://by19941204.github.io/today-i-said/zh/agents-md.html)
 - [Mac mini 一直开着能做什么：把在家说的话记下来，交给 AI agent](https://by19941204.github.io/today-i-said/zh/mac-mini.html)
 - [Mac mini 有麦克风吗？没有。可以用什么代替](https://by19941204.github.io/today-i-said/zh/microphone.html)
-- [一整天说的话怎么变成文字：Plaud、Bee、Omi 和 Mac 应用对比](https://by19941204.github.io/today-i-said/zh/compare.html)
+- [全天录音转文字怎么选：Plaud、Bee、Omi 和 Mac 应用对比](https://by19941204.github.io/today-i-said/zh/compare.html)
 - [Limitless Pendant 和 Rewind 的替代：在家说的话用什么记](https://by19941204.github.io/today-i-said/zh/limitless.html)
 - [一直开着麦克风的 Mac 应用安全吗？三个自己能做的检查](https://by19941204.github.io/today-i-said/zh/check.html)
 - [Qwen3-ASR 1.7B 和 Cohere Transcribe 2.0 对比：Mac mini 实测中文、日语、英语错字率](https://by19941204.github.io/today-i-said/zh/accuracy.html)
