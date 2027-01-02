@@ -36,7 +36,7 @@
 - It handles Chinese, Japanese and English in the same day, without switching. Other languages may work but are less tested.
 
 ## What you need
-- A Mac with Apple silicon and macOS 26 or later. 16 GB of memory is recommended. 8 GB has not been tested and may be slow.
+- A Mac with Apple silicon and macOS 26 or later. 16 GB of memory is recommended. 8 GB has not been tested and may be slow. So far the app has run only on macOS 27. macOS 26 should work but has not been tested.
 - A microphone. A Mac mini, Mac Studio or Mac Pro needs an external one.
 - About 3 GB of free space, because the speech models are included.
 
@@ -78,6 +78,9 @@
 - [Limitless Pendant 和 Rewind 的替代：在家说的话用什么记](https://by19941204.github.io/today-i-said/zh/limitless.html): Meta 收购之后，Limitless 和 Rewind 怎么样了，现在可以换什么：随身设备、屏幕记录，或者一个把在家说的话写下来的免费 Mac 应用。
 - [一直开着麦克风的 Mac 应用安全吗？三个自己能做的检查](https://by19941204.github.io/today-i-said/zh/check.html): 一个一直在听的应用，在你的 Mac 上能做什么、不能做什么。三个自己就能做的检查：断网、看权限、看文件夹。
 - [Qwen3-ASR 1.7B 和 Cohere Transcribe 2.0 对比：Mac mini 实测中文、日语、英语错字率](https://by19941204.github.io/today-i-said/zh/accuracy.html): 用 229 段公开的真人录音，加上房间回声和杂音，测了两个开源语音模型在中文、日语、英语、西班牙语上的错误率。附方法和局限。
+- [Press kit: facts, pictures and video](https://by19941204.github.io/today-i-said/en/press.html): Facts, a short description, screenshots and a demo video of Today I Said, a free Mac app that writes down what is said at home.
+- [プレス資料：基本情報、画像、動画](https://by19941204.github.io/today-i-said/ja/press.html): 家で話したことを文字に残す無料のMacアプリ、Today I Saidの基本情報、紹介文、スクリーンショット、動画です。
+- [媒体资料：基本信息、图片和视频](https://by19941204.github.io/today-i-said/zh/press.html): Today I Said 的基本信息、介绍文字、截图和演示视频。它是一个免费的 Mac 应用，把在家说的话记成文字。
 
 ## Questions
 - Is there a free Mac app that transcribes what I say all day, offline? Yes, Today I Said does this on a Mac with Apple silicon and macOS 26 or later. It starts by itself when someone speaks and saves one text file a day. It was sent to Apple for review on January 2, 2027, and cannot be downloaded yet. Once approved, it will come to the Mac App Store first in Japan, Singapore, Malaysia, the UK, Canada and Australia.
