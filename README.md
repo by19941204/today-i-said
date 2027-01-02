@@ -2,9 +2,9 @@
 
 ## English
 
-Today I Said is a free Mac app that turns what you and your family say at home into one text file a day, with times and names. It works offline, and any AI can read it.
+Today I Said is a free Mac app that turns what you and your family say at home into one text file a day, with times and names. Any AI agent can read it for a diary, to-dos or recall. It works offline.
 
-**Free to use.** There are no ads, in-app purchases or subscriptions, and you do not need an account. It was sent to Apple for review on December 30, 2026, and cannot be downloaded yet. It will come to the Mac App Store first in Japan, Singapore, Malaysia, the UK, Canada and Australia.
+**Free to use.** There are no ads, in-app purchases or subscriptions, and you do not need an account. It was sent to Apple for review on January 2, 2027, and cannot be downloaded yet. It will come to the Mac App Store first in Japan, Singapore, Malaysia, the UK, Canada and Australia.
 
 ### What it does
 
@@ -18,7 +18,8 @@ Today I Said is a free Mac app that turns what you and your family say at home i
 
 ### Links
 
-- [Today I Said: free Mac app that writes down what you say at home](https://by19941204.github.io/today-i-said/en/)
+- [Today I Said: free Mac app that lets your AI agents read your day](https://by19941204.github.io/today-i-said/en/)
+- [How to let your AI agents read what was said at home](https://by19941204.github.io/today-i-said/en/agents.html)
 - [How to turn what you say all day into a diary with AI](https://by19941204.github.io/today-i-said/en/diary.html)
 - [5 ways to keep a record of what is said at home, compared](https://by19941204.github.io/today-i-said/en/compare.html)
 - [Use a Mac mini as an always-on voice log at home](https://by19941204.github.io/today-i-said/en/mac-mini.html)
@@ -28,9 +29,9 @@ This repository holds the website only. The app's source code is not here. Quest
 
 ## 日本語
 
-Today I Saidは、記録だけをする無料のMacアプリです。自分と家族が家で話したことを、そのまま、時刻と名前付きで1日1つのテキストファイルに残します。日記も振り返りも分析もAIにできますが、足りないのはその元になる記録です。音声の処理はMacの中で行います。
+Today I Saidは、自分と家族が家で話したことを、時刻と名前付きで1日1つのテキストファイルに残す無料のMacアプリです。日記、やること、思い出しに、どのAIエージェントでも読めます。音声の処理はMacの中で行います。
 
-**無料で使えます。** 広告、アプリ内課金、定期購入はなく、アカウントも要りません。2026年12月30日にAppleの審査に出したところで、まだダウンロードできません。Mac App Storeで、まず日本、シンガポール、マレーシア、イギリス、カナダ、オーストラリアから公開します。
+**無料で使えます。** 広告、アプリ内課金、定期購入はなく、アカウントも要りません。2027年1月2日にAppleの審査に出したところで、まだダウンロードできません。Mac App Storeで、まず日本、シンガポール、マレーシア、イギリス、カナダ、オーストラリアから公開します。
 
 ### できること
 
@@ -44,7 +45,8 @@ Today I Saidは、記録だけをする無料のMacアプリです。自分と�
 
 ### リンク
 
-- [Today I Said｜家で話したことを文字で残す、無料のMacアプリ](https://by19941204.github.io/today-i-said/ja/)
+- [Today I Said｜家での一日をAIエージェントが読める、無料のMacアプリ](https://by19941204.github.io/today-i-said/ja/)
+- [家で話したことを、AIエージェントに読ませる方法](https://by19941204.github.io/today-i-said/ja/agents.html)
 - [一日に話したことを、AIで日記にする方法](https://by19941204.github.io/today-i-said/ja/diary.html)
 - [家で話したことを記録する5つの方法を比べる](https://by19941204.github.io/today-i-said/ja/compare.html)
 - [Mac miniを、家の会話をいつも書き留める記録係にする](https://by19941204.github.io/today-i-said/ja/mac-mini.html)
@@ -54,9 +56,9 @@ Today I Saidは、記録だけをする無料のMacアプリです。自分と�
 
 ## 中文
 
-Today I Said 是一个只做记录的免费 Mac 应用：把你和家里人说的话照原样变成文字，带时间和名字，每天一个文件。写日记、回忆、分析，AI 都能做，缺的是记录。有了它，用哪个模型都行。声音只在你的 Mac 上处理。
+Today I Said 是免费的 Mac 应用：把你和家里人在家说的话变成文字，带时间和名字，每天一个文件。写日记、理待办、找回忆，哪个 AI agent 都能来读。声音只在你的 Mac 上处理。
 
-**免费使用。** 没有广告，没有内购，没有订阅，也不用注册账号。2026年12月30日已提交苹果审核，现在还不能下载。会在 Mac App Store 上架，先从日本、新加坡、马来西亚、英国、加拿大、澳大利亚开始。
+**免费使用。** 没有广告，没有内购，没有订阅，也不用注册账号。2027年1月2日已提交苹果审核，现在还不能下载。会在 Mac App Store 上架，先从日本、新加坡、马来西亚、英国、加拿大、澳大利亚开始。
 
 ### 它做什么
 
@@ -70,7 +72,8 @@ Today I Said 是一个只做记录的免费 Mac 应用：把你和家里人说�
 
 ### 链接
 
-- [Today I Said：把在家说的话记成文字，免费的 Mac 应用](https://by19941204.github.io/today-i-said/zh/)
+- [Today I Said：让你的 AI agent 读到你在家的一天，免费 Mac 应用](https://by19941204.github.io/today-i-said/zh/)
+- [怎么让你的 AI agent 读到家里说过的话](https://by19941204.github.io/today-i-said/zh/agents.html)
 - [怎么把一天说的话，用 AI 写成日记](https://by19941204.github.io/today-i-said/zh/diary.html)
 - [记录在家说的话，5 种办法对比](https://by19941204.github.io/today-i-said/zh/compare.html)
 - [用 Mac mini 做家里一直开着的语音记录](https://by19941204.github.io/today-i-said/zh/mac-mini.html)
